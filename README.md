@@ -1,6 +1,12 @@
 # What do shoppers really think of plant-based food?
 
-Star ratings say whether people like a product, but not why. This project reads Amazon reviews of plant-based food and works out how people feel about six things separately: **taste, texture, price, packaging, nutrition and ethics**.
+**Aim:** To build and test a model that picks out how shoppers feel about each aspect of plant-based food from their online reviews, and to understand what shapes their opinions.
+
+## Introduction
+
+Star ratings say whether people like a product, but not why. A middling rating can hide strong approval of a product's nutrition and disappointment with its texture. Online reviews hold that detail, in the words of people who bought the product, but there are far too many to read by hand.
+
+This project reads Amazon reviews of plant-based food and works out how people feel about six things separately: **taste, texture, price, packaging, nutrition and ethics**.
 
 It was my MSc Data Science dissertation. I also have a BSc in Food Science.
 
