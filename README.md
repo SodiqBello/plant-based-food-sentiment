@@ -21,7 +21,11 @@ It was my MSc Data Science dissertation. I also have a BSc in Food Science.
 
 *Rows may not add to 100% because of rounding. The packaging and texture rows are less reliable: see [Limitations](#limitations).*
 
-**Why it matters.** For a producer, or anyone encouraging people to eat more plant-based food, these results suggest looking at price, packaging and texture before taste.
+## Why this matters
+
+Interest in plant-based food is growing, driven by concerns about health, the environment and animal welfare [1, 2]. Keeping customers is harder. Taste and price are among the main barriers to buying again [1]. Consumers often compare plant-based products with conventional animal-derived foods and may reject them if they are perceived as bland, unnatural, or overly processed [1].
+
+For a producer, or anyone encouraging people to eat more plant-based food, my results suggest looking at price, packaging and texture before taste.
 
 ## How well does the model work?
 
@@ -72,3 +76,8 @@ pip install -r requirements.txt
 ```
 
 Download the source data as described in [data/README.md](data/README.md), then run the notebooks in order from the `notebooks` folder. Notebook 4 needs a GPU, and a free Google Colab one is enough. The review text and my labels are not included, for the reasons given there.
+
+## References
+
+1. Kershaw, J., Nolden, A., Ellinger, L. and Dlamini, N. N. (2025). Consumers' perceptions of plant-based alternatives relative to the foods they directly imitate. *Food Quality and Preference*, 129, 105519. https://doi.org/10.1016/j.foodqual.2025.105519
+2. Pointke, M., Ohlau, M., Risius, A. and Pawelzik, E. (2022). Plant-based only: Investigating consumers' sensory perception, motivation, and knowledge of different plant-based alternative products on the market. *Foods*, 11(15), 2339. https://doi.org/10.3390/foods11152339
