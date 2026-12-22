@@ -8,7 +8,7 @@ Star ratings say whether people like a product, but not why. A middling rating c
 
 This project reads Amazon reviews of plant-based food and works out how people feel about six things separately: **taste, texture, price, packaging, nutrition and ethics**.
 
-It was my MSc Data Science dissertation. I also have a BSc in Food Science.
+It was my MSc Data Science dissertation.
 
 ## What I found
 
