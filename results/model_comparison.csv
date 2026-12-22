@@ -1,0 +1,6 @@
+method,accuracy,macro_f1
+Always positive,0.574,0.243
+Star rating,0.658,0.505
+Most common label per aspect,0.7,0.47
+TF-IDF + logistic regression,0.658,0.593
+RoBERTa (fine-tuned),0.774,0.716
