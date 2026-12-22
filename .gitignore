@@ -1,0 +1,12 @@
+# Datasets and model weights stay out of the repository (see data/README.md)
+data/*
+!data/README.md
+*.jsonl
+*.jsonl.gz
+*.safetensors
+*.bin
+
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
